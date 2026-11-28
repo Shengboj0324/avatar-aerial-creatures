@@ -39,7 +39,7 @@ Shared hosts usually only open your game port, so serve the pack from this relea
 resource-pack:
   mode: url
   url: "https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.0/avatar_aerial_creatures_pack.zip"
-  sha1: "fbee2582f3318d4410cf4c9aa826a2673ae7cd84"
+  sha1: "23c326f1b1e514e14dc7b21bc5e344101ebfb25a"
   required: true
 ```
 
