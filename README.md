@@ -12,12 +12,12 @@ Tame, ride and raise two flying creatures inspired by Pandora: the agile, four-w
 
 ## Download
 
-All files are on the [**v2.0.0 release page**](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/tag/v2.0.0).
+Latest: [**v2.0.1**](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/tag/v2.0.1) (Paper bug fixes, leads, name tags, combat and sounds). The video is on the [v2.0.0 release](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/tag/v2.0.0).
 
 | Edition | File | Players need |
 |---|---|---|
-| Fabric mod | [`avatar-aerial-creatures-fabric-2.0.0.jar`](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.0/avatar-aerial-creatures-fabric-2.0.0.jar) | Fabric Loader ≥ 0.20.1 + Fabric API ≥ 0.165.2 |
-| Paper plugin | [`avatar-aerial-creatures-paper-2.0.0.jar`](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.0/avatar-aerial-creatures-paper-2.0.0.jar) | nothing: the resource pack is sent automatically |
+| Fabric mod | [`avatar-aerial-creatures-fabric-2.0.1.jar`](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.1/avatar-aerial-creatures-fabric-2.0.1.jar) | Fabric Loader ≥ 0.20.1 + Fabric API ≥ 0.165.2 |
+| Paper plugin | [`avatar-aerial-creatures-paper-2.0.1.jar`](https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.1/avatar-aerial-creatures-paper-2.0.1.jar) | nothing: the resource pack is sent automatically |
 
 | Mountain Banshee | Great Leonopteryx |
 |---|---|
@@ -38,7 +38,7 @@ Shared hosts usually only open your game port, so serve the pack from this relea
 ```yaml
 resource-pack:
   mode: url
-  url: "https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.0/avatar_aerial_creatures_pack.zip"
+  url: "https://github.com/Shengboj0324/avatar-aerial-creatures/releases/download/v2.0.1/avatar_aerial_creatures_pack.zip"
   sha1: "23c326f1b1e514e14dc7b21bc5e344101ebfb25a"
   required: true
 ```
@@ -65,7 +65,9 @@ Then restart the server. Ops can test with `/avatar spawn mountain_banshee`, and
 
 **Breeding.** Feed an **Incubation Plant** to two tamed adult banshees with the same owner, and they lay an egg. It hatches in 20–40 minutes, twice as fast next to a fully grown plant. Only Silk Touch can move an egg. Hatchlings grow up in about 40 minutes.
 
-**Horn recall.** Sneak-use a *Call* goat horn on your Leonopteryx to pair it. Blowing the horn later summons it, even from another dimension.
+**Horn recall.** Sneak-use a *Call* goat horn near your Leonopteryx to pair it. Blowing the horn later summons it from anywhere, even another dimension, as long as you stand under open sky.
+
+**Leads and names.** Tamed banshees can be put on a lead (the Leonopteryx is too proud for one), and name tags work on both. Tamed creatures stay near wherever you last left them.
 
 **Personality.** Five emotional drives shape how they act. They lean into petting, eat from your hand, yawn, preen and shake off rain. They flutter with joy when you come home, threaten strangers near a wild roost, and sleep at night with their heads tucked in.
 
